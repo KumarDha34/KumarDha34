@@ -28,7 +28,7 @@ I believe in consistent learning and coding. Here's a snapshot of my GitHub acti
 
 **GitHub Overview**
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KumarDha34&show_icons=true&theme=radical&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=KumarDha34&show_icons=true&theme=radical&hide_border=true&include_all_commits=true)
 
 **Contribution Streak**
 
@@ -36,7 +36,7 @@ I believe in consistent learning and coding. Here's a snapshot of my GitHub acti
 
 **Most Used Programming Languages**
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KumarDha34&layout=compact&theme=radical&hide_border=true&langs_count=10)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=KumarDha34&layout=compact&theme=radical&hide_border=true&langs_count=10)
 
 ---
 
