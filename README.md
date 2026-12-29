@@ -1,77 +1,60 @@
-# 👋 Hi, I'm Kumar Dhamala
+# 🚀 Hi, I'm Kumar Dhamala
 
-### Python & Django Backend Developer | BCA Student | IT Enthusiast
+\
 
-[![Gmail](https://img.shields.io/badge/Email-dhamalakumar834%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white)](mailto:dhamalakumar834@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-KumarDha34-181717?style=flat-square&logo=github)](https://github.com/KumarDha34)
 
-I'm a **BCA student and aspiring Django Backend Developer** passionate about building reliable, scalable, and user-friendly web applications.
+I am a **BCA Student** and a **Python/Django Developer** who loves building functional, user-friendly web applications. I focus on creating clean backend logic and seamless user experiences, turning complex ideas into practical digital solutions.
 
-I specialize in **Python and Django backend development**, with experience in designing RESTful APIs, implementing authentication systems, managing databases, and developing practical web-based solutions.
-
-I enjoy solving problems through code, continuously improving my technical skills, and turning ideas into functional software applications.
-
-- 🎓 **Education:** Bachelor of Computer Applications (BCA)
-- 💻 **Specialization:** Python, Django & Backend Development
-- 🔧 **Core Interests:** REST API Development, Database Design & Software Engineering
-- 🌱 **Currently Learning:** Advanced Django REST Framework, AWS and Cloud Deployment
-- 🎯 **Goal:** Building efficient, secure, and scalable software solutions
+- 🎓 **BCA Student** passionate about technology and software development.
+- 💻 **My Stack:** Python, Django, Django REST Framework, JavaScript, PostgreSQL.
+- 🌱 **Learning:** Advanced API design with **Django REST Framework** and deploying applications on **AWS (EC2, S3)**.
 
 ---
 
-## 🛠️ Technical Skills
+### 🛠️ My Tech Toolbox
 
-| Category | Technologies |
-|---|---|
-| **Programming Languages** | Python, JavaScript, HTML5, CSS3 |
-| **Backend Development** | Django, Django REST Framework |
-| **Frontend Development** | HTML, CSS, Bootstrap, Tailwind CSS |
-| **Databases** | PostgreSQL, MySQL |
-| **Cloud & Deployment** | AWS (EC2, S3) |
-| **Development Tools** | Git, GitHub, Postman, VS Code |
+| **Category**               | **Skills & Technologies** |
+| :------------------------- | :------------------------ |
+| **Languages**              | &#x20; &#x20;             |
+| **Frameworks & Libraries** | &#x20; &#x20;             |
+| **Databases**              | &#x20;                    |
+| **Cloud & Tools**          | &#x20;&#x20;              |
 
 ---
 
-## 💻 What I Work On
+### 📊 GitHub Stats & Activity
 
-- **Backend Development:** Building structured and maintainable backend applications using Python and Django.
-- **REST API Development:** Designing and developing RESTful APIs using Django REST Framework.
-- **Database Management:** Designing database structures, relationships, and efficient queries using PostgreSQL and MySQL.
-- **Authentication & Security:** Implementing user authentication, authorization, and secure application workflows.
-- **Problem Solving:** Writing clean, reusable, and maintainable code to solve real-world problems.
+I believe in consistent learning and coding. Here's a snapshot of my GitHub activity.
 
----
+**GitHub Overview & Contribution Streak**
 
-## 📊 GitHub Stats & Activity
+\<p align="center">   \<img     src="[https://github-readme-stats.vercel.app/api?username=KumarDha34&show_icons=true&theme=radical&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=KumarDha34\&show_icons=true\&theme=radical\&hide_border=true\&include_all_commits=true)"     alt="Kumar's GitHub Statistics"     width="48%"   />   \<img     src="[https://streak-stats.demolab.com?user=KumarDha34&theme=radical&hide_border=true](https://streak-stats.demolab.com?user=KumarDha34\&theme=radical\&hide_border=true)"     alt="GitHub Contribution Streak"     width="48%"   /> \</p>
 
-I believe in consistency, continuous learning, and improving through practical development.
+**Most Used Programming Languages**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KumarDha34&show_icons=true&theme=radical&hide_border=true" alt="Kumar's GitHub Statistics" width="48%" />
-  <img src="https://streak-stats.demolab.com?user=KumarDha34&theme=radical&hide_border=true" alt="GitHub Contribution Streak" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KumarDha34&layout=compact&theme=radical&hide_border=true" alt="Most Used Programming Languages" width="45%" />
-</p>
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KumarDha34&layout=compact&theme=radical&hide_border=true&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=KumarDha34\&layout=compact\&theme=radical\&hide_border=true\&langs_count=10)"
+&#x20;   alt="Most Used Programming Languages"
+&#x20;   width="50%"
+&#x20; />
+\</p>
 
 ---
 
-## 🌐 Connect With Me
+### 🌐 Let's Connect and Collaborate!
 
-I'm always interested in learning, collaborating on meaningful projects, and connecting with fellow developers.
+I'm always open to discussing new projects, collaboration opportunities, or just having a chat about tech.
 
-- 📧 **Email:** [dhamalakumar834@gmail.com](mailto:dhamalakumar834@gmail.com)
-- 🐙 **GitHub:** [github.com/KumarDha34](https://github.com/KumarDha34)
-
----
-
-## 💡 My Development Philosophy
-
-> "Great software is built through continuous learning, thoughtful problem-solving, and clean, maintainable code."
+- 📧 **Email:** [dhamalakumar834@gmail.com](mailto\:dhamalakumar834@gmail.com)
+- 🐙 **GitHub:** [KumarDha34](https://github.com/KumarDha34)
 
 ---
 
-⭐ **Thanks for visiting my profile!**
+### 🎯 Quote I Code By
 
-Feel free to explore my repositories, check out my projects, and connect with me. I'm always open to learning and collaborating.
+> **"Code is like poetry. It should be clean, elegant, and easy to read."**
+
+---
+
+⭐️ **Thanks for visiting!** Feel free to explore my repositories and leave a star if you find something interesting.
