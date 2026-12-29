@@ -1,49 +1,77 @@
-# 🚀 Hi, I'm Kumar Dhamala
+# 👋 Hi, I'm Kumar Dhamala
 
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=flat-square&logo=gmail)](mailto:dhamalakumar834@gmail.com)
+### Python & Django Backend Developer | BCA Student | IT Enthusiast
 
-I am a **BCA Student** and a **Python/Django Developer** who loves building functional, user-friendly web applications. I focus on creating clean backend logic and seamless user experiences, turning complex ideas into practical digital solutions.
+[![Gmail](https://img.shields.io/badge/Email-dhamalakumar834%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white)](mailto:dhamalakumar834@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-KumarDha34-181717?style=flat-square&logo=github)](https://github.com/KumarDha34)
 
-*   🎓 **BCA Student passionate about technology
-*   💻 **My Stack:** Python, Django, DRF, JavaScript, PostgreSQL
-*   🌱 **Learning:** Advanced API design with **Django Rest Framework** and deploying apps on **AWS** (EC2, S3).
+I'm a **BCA student and aspiring Django Backend Developer** passionate about building reliable, scalable, and user-friendly web applications.
 
----
+I specialize in **Python and Django backend development**, with experience in designing RESTful APIs, implementing authentication systems, managing databases, and developing practical web-based solutions.
 
-### 🛠️ My Tech Toolbox
+I enjoy solving problems through code, continuously improving my technical skills, and turning ideas into functional software applications.
 
-| **Category** | **Skills & Technologies** |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
-| **Frameworks & Libs** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Django REST Framework](https://img.shields.io/badge/DRF-ff1709?style=flat-square&logo=django&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **Cloud & Tools** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
+- 🎓 **Education:** Bachelor of Computer Applications (BCA)
+- 💻 **Specialization:** Python, Django & Backend Development
+- 🔧 **Core Interests:** REST API Development, Database Design & Software Engineering
+- 🌱 **Currently Learning:** Advanced Django REST Framework, AWS and Cloud Deployment
+- 🎯 **Goal:** Building efficient, secure, and scalable software solutions
 
 ---
 
----
+## 🛠️ Technical Skills
 
-### 📊 GitHub Stats & Activity
-
-I believe in consistent learning and coding. Here's a snapshot of my GitHub activity.
-
-\<p align="center">   \<img     src="[https://streak-stats.demolab.com?user=KumarDha34&theme=radical&hide_border=true](https://streak-stats.demolab.com?user=KumarDha34\&theme=radical\&hide_border=true)"     alt="GitHub Contribution Streak"     width="48%"   />   \<img     src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KumarDha34&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KumarDha34\&layout=compact\&theme=radical\&hide_border=true)"     alt="Most Used Languages"     width="40%"   /> \</p>
-
-
----
-
-### 🌐 Let's Connect and Collaborate!
-
-I'm always open to discussing new projects, collaboration opportunities, or just having a chat about tech.
-
-*   📧 **Email:** [dhamalakumar834@gmail.com](mailto:dhamalakumar834@gmail.com)
+| Category | Technologies |
+|---|---|
+| **Programming Languages** | Python, JavaScript, HTML5, CSS3 |
+| **Backend Development** | Django, Django REST Framework |
+| **Frontend Development** | HTML, CSS, Bootstrap, Tailwind CSS |
+| **Databases** | PostgreSQL, MySQL |
+| **Cloud & Deployment** | AWS (EC2, S3) |
+| **Development Tools** | Git, GitHub, Postman, VS Code |
 
 ---
 
-### 🎯 Quote I Code By
+## 💻 What I Work On
 
-> **"Code is like poetry. It should be clean, elegant, and easy to read."**
+- **Backend Development:** Building structured and maintainable backend applications using Python and Django.
+- **REST API Development:** Designing and developing RESTful APIs using Django REST Framework.
+- **Database Management:** Designing database structures, relationships, and efficient queries using PostgreSQL and MySQL.
+- **Authentication & Security:** Implementing user authentication, authorization, and secure application workflows.
+- **Problem Solving:** Writing clean, reusable, and maintainable code to solve real-world problems.
 
-* * *
+---
 
-⭐️ **Thanks for visiting!** Feel free to explore my repositories and leave a star if you find something interesting.
+## 📊 GitHub Stats & Activity
+
+I believe in consistency, continuous learning, and improving through practical development.
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KumarDha34&show_icons=true&theme=radical&hide_border=true" alt="Kumar's GitHub Statistics" width="48%" />
+  <img src="https://streak-stats.demolab.com?user=KumarDha34&theme=radical&hide_border=true" alt="GitHub Contribution Streak" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KumarDha34&layout=compact&theme=radical&hide_border=true" alt="Most Used Programming Languages" width="45%" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+I'm always interested in learning, collaborating on meaningful projects, and connecting with fellow developers.
+
+- 📧 **Email:** [dhamalakumar834@gmail.com](mailto:dhamalakumar834@gmail.com)
+- 🐙 **GitHub:** [github.com/KumarDha34](https://github.com/KumarDha34)
+
+---
+
+## 💡 My Development Philosophy
+
+> "Great software is built through continuous learning, thoughtful problem-solving, and clean, maintainable code."
+
+---
+
+⭐ **Thanks for visiting my profile!**
+
+Feel free to explore my repositories, check out my projects, and connect with me. I'm always open to learning and collaborating.
